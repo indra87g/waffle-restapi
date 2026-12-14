@@ -1,4 +1,4 @@
-# ContohPlugin REST API
+# Waffle REST API
 
 This plugin provides a RESTful API to interact with your Nukkit server. You can get server information, see online players, and upload files.
 
